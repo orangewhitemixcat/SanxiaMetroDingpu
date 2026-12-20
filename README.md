@@ -25,4 +25,4 @@
 4. 點進該次執行結果，在最下方的 **Artifacts** 下載 `SanxiaMetroDingpu-debug-apk`，解壓縮取得 `app-debug.apk` 傳到手機安裝即可。
 
 ## 圖示檔案說明
-Launcher PNG 圖示以 base64 文字檔（`*.png.b64`）存放在 repo 中，GitHub Actions 編譯前會自動還原；本機編譯前請先執行 `bash restore-icons.sh`。
+Launcher PNG 圖示以 base64 文字檔（`*.png.b64`）存放在 repo 中，GitHub Actions 編譯前會自動還原（還原後編碼檔會被移到 `.restored-icons-backup/`，避免與 PNG 構成重複資源）；本機編譯前請先執行 `bash restore-icons.sh`。
